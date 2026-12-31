@@ -1,0 +1,31 @@
+# Build outputs
+build/
+*.exe
+*.o
+*.obj
+*.out
+
+# Local IDE configuration (contains machine-specific compiler paths)
+.vscode/
+
+# Course-provided local datasets & locally generated large CSVs
+data/large/
+data/small/
+data/benchmark_large/
+data/benchmark_1m/
+benchmark/benchmark_results_custom.csv
+benchmark/benchmark_results_1m.csv
+
+# Personal course submission documents & local-path dialogue exports
+2-课程设计日志-*.docx
+3-数据结构课程设计报告-*.docx
+数据结构课程设计报告-*.docx
+ai_dialogues.json
+ai_dev_debug_review_dialogues.json
+ai_dialogues.html
+
+# Temporary runtime files
+_cmp_*.csv
+_t5_*.csv
+_t6_*.csv
+_tmp_*/
